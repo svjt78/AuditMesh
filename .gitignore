@@ -1,0 +1,56 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.cache/
+.venv/
+venv/
+ENV/
+
+# Node / Next.js
+node_modules/
+.pnp/
+.pnp.js
+.next/
+out/
+coverage/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.pid
+
+# Runtime data
+/data/
+backend/data/
+
+# Temporary
+*.tmp
+*.bak
+
+# Claude / AI agent config
+.claude/
+CLAUDE.md
+AGENTS.md
